@@ -11,8 +11,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
-
-model-routing: false
+model: gpt-5.4
 
 tools:
   edit:
