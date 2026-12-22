@@ -12,6 +12,8 @@ engine:
   id: copilot
   copilot-sdk: true
 
+model-routing: false
+
 tools:
   edit:
   web-fetch:
